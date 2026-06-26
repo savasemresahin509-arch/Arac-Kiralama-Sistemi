@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1208</width>
+    <height>551</height>
+   </rect>
+  </property>
+  <property name="font">
+   <font>
+    <italic>true</italic>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QTableWidget" name="table_kiralar">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>110</y>
+     <width>1021</width>
+     <height>281</height>
+    </rect>
+   </property>
+   <column>
+    <property name="text">
+     <string>Müşteri</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Araç</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Başlangıç Tarihi</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Bitiş Tarihi</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Gün</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Tutar</string>
+    </property>
+   </column>
+  </widget>
+  <widget class="QPushButton" name="btn_yenile">
+   <property name="geometry">
+    <rect>
+     <x>360</x>
+     <y>450</y>
+     <width>90</width>
+     <height>29</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Yenile</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_geri">
+   <property name="geometry">
+    <rect>
+     <x>690</x>
+     <y>450</y>
+     <width>90</width>
+     <height>29</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Geri</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

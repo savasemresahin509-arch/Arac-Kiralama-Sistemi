@@ -1,0 +1,5 @@
+[project]
+name = "PySide Widgets Project"
+
+[tool.pyside6-project]
+files = ["arac.ui", "form.ui", "kiralama.ui", "liste.ui", "musteri.ui", "widget.py"]
